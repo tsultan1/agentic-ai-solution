@@ -86,9 +86,6 @@ agentic-ai-solution/
     └── debug_example.py         # Example of how to debug
 ```
 
-## For Interviews
-
-When explaining this to interviewers:
 
 **"This is a multi-step agentic AI workflow."**
 - Each step uses the output from the previous step
@@ -96,34 +93,4 @@ When explaining this to interviewers:
 - All decisions are logged so we can debug
 - It follows a state machine pattern
 
-**Key Benefits:**
-- ✅ Explainable - You see exactly what the AI decided and why
-- ✅ Debuggable - Full audit trail of every LLM call
-- ✅ Scalable - Easy to add more steps or tools
-- ✅ Production-ready - Error handling and logging built in
-- ✅ Flexible - Works with any input (not hardcoded)
 
-## Next Steps to Learn
-
-1. Read through `src/main.py` - shows how to use the agent
-2. Look at `src/agent.py` - see how steps are orchestrated
-3. Check `src/tools/` - individual tool implementations
-4. Run it and see the output!
-
-## Common Questions
-
-**Q: How much will this cost?**
-A: Almost nothing. You get \$5 free credits from OpenAI. Our agent uses GPT-4o mini which is very cheap (~\$0.0001 per ticket).
-
-**Q: Can I modify the agent?**
-A: Yes! Everything is commented and modular. Change prompts, add steps, modify routing logic easily.
-
-**Q: How do I handle errors?**
-A: Check the logs. Every LLM call is logged. If something fails, you'll see exactly what happened.
-
-**Q: Can I use a different LLM?**
-A: Yes, but requires code changes in `config.py`. For now, this uses OpenAI.
-
----
-
-**Ready to learn? Start with:** `python src/main.py`
