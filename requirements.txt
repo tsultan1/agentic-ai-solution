@@ -1,0 +1,10 @@
+# Core dependencies for the agentic AI solution
+
+# OpenAI API client - for calling GPT models
+openai==1.3.0
+
+# Environment variables - to load API key from .env file
+python-dotenv==1.0.0
+
+# HTTP requests - for making API calls (if needed)
+requests==2.31.0
