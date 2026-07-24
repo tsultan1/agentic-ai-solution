@@ -3,8 +3,14 @@
 # This module handles all logging for the agent.
 # Logging lets us see what the agent is doing at each step (for debugging).
 
+"""
+Provides shared logging for the ticket-processing workflow.
+
+Logs application progress, LLM steps, successful operations, errors, and
+debugging information to the console and a JSON file.
+"""
+
 import json
-import sys
 from datetime import datetime
 from typing import Any, Dict
 from src.config import DEBUG_MODE, LOG_FILE

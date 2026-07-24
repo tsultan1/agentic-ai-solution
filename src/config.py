@@ -16,6 +16,14 @@ load_dotenv()
 
 # Get API key from environment (set in .env file)
 # If not found, raise error (won't work without it)
+
+"""
+Central configuration for the application.
+
+Loads environment variables and defines shared settings such as the OpenAI
+model, generation limits, valid departments, priority levels, and logging.
+"""
+
 OPENAI_API_KEY = os.getenv('OPENAI_API_KEY')
 if not OPENAI_API_KEY:
     raise ValueError(
@@ -52,11 +60,13 @@ AGENT_MAX_TOKENS = 500
 # Valid departments that tickets can be routed to
 # Used by the router tool to validate routing decisions
 VALID_DEPARTMENTS = [
-    'TECH_SUPPORT',      # For technical/bug issues
-    'BILLING_SUPPORT',   # For payment/subscription issues
-    'FEATURE_REQUEST',   # For feature requests
-    'GENERAL_SUPPORT',   # For general questions
-    'URGENT_SUPPORT',    # For critical/urgent issues
+    'TECH_SUPPORT',
+    'ACCOUNT_ACCESS',
+    'BILLING_SUPPORT',
+    'PRODUCT_SUPPORT',
+    'SALES_SUPPORT',
+    'SECURITY_FRAUD',
+    'GENERAL_SUPPORT',
 ]
 
 # ============================================
